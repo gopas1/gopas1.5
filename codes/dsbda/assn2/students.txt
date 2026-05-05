@@ -1,0 +1,11 @@
+RollNo,Name,Gender,Maths,Science,English,Attendance
+1,Asha,F,85,78,88,92
+2,Rahul,M,90,85,,85
+3,Priya,F,78,72,70,88
+4,Arjun,M,120,88,92,95
+5,Kavya,F,65,60,58,
+6,Rohan,M,55,48,52,80
+7,Neha,F,95,98,100,97
+8,Amit,M,40,42,38,70
+9,Sneha,F,88,85,90,abc
+10,Varun,M,72,75,70,85

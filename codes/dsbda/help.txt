@@ -1,0 +1,17 @@
+--normal case--
+
+javac -classpath $(hadoop classpath) -d . WordCount.java
+jar -cvf wordcount.jar *.class
+hadoop jar wordcount.jar WordCount input.txt output
+cat output/part-r-00000
+
+
+
+---- mentos case ------
+
+1. which hadoop // got the address
+2. export HADOOP_HOME=/usr/lib/hadoop // likely address
+3. export PATH=$PATH:$HADOOP_HOME/bin
+4. javac -classpath $(hadoop classpath) -d . WordCount.java
+continue normal case
+
